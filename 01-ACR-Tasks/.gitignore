@@ -1,0 +1,19 @@
+# Azure environment files
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# VS Code
+.vsco*e/
+
+# Azure credentials
+.azure*
+
+# Secrets**.pem
+*.key
